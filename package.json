@@ -1,0 +1,9 @@
+{
+  "name": "field-and-form-market",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "dev:api": "node --watch server/index.js", "build": "tsc -b && vite build", "preview": "vite preview" },
+  "dependencies": { "@vitejs/plugin-react": "latest", "vite": "latest", "typescript": "latest", "react": "latest", "react-dom": "latest", "lucide-react": "latest", "express": "^5.1.0", "mongoose": "^8.19.0", "cors": "^2.8.5", "dotenv": "^16.6.1", "zod": "^4.1.12" },
+  "devDependencies": { "@types/react": "latest", "@types/react-dom": "latest" }
+}
